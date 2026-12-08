@@ -19,3 +19,6 @@ GEMINI_API_KEY="$GEMINI_API_KEY" node scripts/start.mjs
 ## Сборка для Sites
 
 Команда `node scripts/build.mjs` собирает Cloudflare Worker в `dist/server/index.js`. Для развёртывания используйте этот файл и `.openai/hosting.json`. Администратор проекта задаёт `GEMINI_API_KEY` как секрет хостинга. Опубликованный обработчик Gemini требует входа через ChatGPT. Локальный сервер слушает только `127.0.0.1`.
+
+Веб сайт ссылка:
+https://achaka119.github.io/lineaAi/
